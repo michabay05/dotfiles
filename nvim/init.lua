@@ -2,7 +2,6 @@ require("options")
 require("keymaps")
 
 vim.pack.add({
-    "https://github.com/blazkowolf/gruber-darker.nvim",
     "https://github.com/stevearc/overseer.nvim",
 
     { src = "https://github.com/stevearc/oil.nvim", version = "v2.16.0" },
@@ -21,8 +20,6 @@ vim.pack.add({
     "https://github.com/rafamadriz/friendly-snippets",
     { src = "https://github.com/chomosuke/typst-preview.nvim", version = "v1.5.0" },
 })
-
-vim.cmd.colorscheme("gruber-darker")
 
 require("oil-config")
 require("telescope-config")

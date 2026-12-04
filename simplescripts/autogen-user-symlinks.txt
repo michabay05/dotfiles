@@ -5,12 +5,14 @@ fd
 fzf
 gf2
 glslangValidator
+hugo
 lazygit
 lgt
 love
 matlab
 mex
 nvim
+oc
 odin
 processing
 raddbg

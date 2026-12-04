@@ -1,6 +1,5 @@
-font-family = CodeNewRoman Nerd Font
+font-family = Consolas
 font-size = 12.5
-# theme = Dimmed Monokai
 window-theme = dark
 auto-update = off
 adjust-cursor-thickness = 50%

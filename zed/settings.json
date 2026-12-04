@@ -7,42 +7,47 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_buffer_font_size": 15.5,
+  "agent_ui_font_size": 15.5,
+  "buffer_line_height": {
+    "custom": 1.45,
+  },
   "terminal": {
-    "font_family": "CodeNewRoman Nerd Font"
+    "font_family": "Consolas",
   },
   "agent_servers": {
-    "antigravity-acp": {
-      "type": "registry"
-    }
+    "opencode": {
+      "type": "registry",
+    },
   },
-  "buffer_font_family": "CodeNewRoman Nerd Font",
+  "buffer_font_family": "Consolas",
   "auto_update": false,
   "agent": {
     "dock": "right",
     "favorite_models": [],
-    "model_parameters": []
+    "model_parameters": [],
   },
   "outline_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "git_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "project_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
-    "anthropic_retention": false
+    "anthropic_retention": false,
   },
-  "vim_mode": true,
+  "vim_mode": false,
   "ui_font_size": 16,
   "buffer_font_size": 16.0,
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark",
+    "dark": "Dark 2026",
   },
   "lsp": {
     "tinymist": {
@@ -54,7 +59,35 @@
             "enabled": true,
           },
         },
-      }
-    }
-  }
+      },
+    },
+  },
+  "theme_overrides": {
+    "Dark 2026": {
+      "element.background": "#FFFFFF14",
+      "element.hover": "#FFFFFF14",
+      "players": [
+        {
+          "cursor": "#BFBFBFFF",
+        },
+      ],
+      "syntax": {
+        "label": {
+          "color": "#FFA657FF",
+        },
+        "property": {
+          "color": "#BFBFBFFF",
+        },
+        "variable": {
+          "color": "#FFA657FF",
+        },
+        "variable.parameter": {
+          "color": "#FFA657FF",
+        },
+        "enum": {
+          "color": "#4EC9B0",
+        },
+      },
+    },
+  },
 }

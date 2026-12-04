@@ -15,15 +15,17 @@ fred
 fzf-v0.74.2
 gitproj
 glslang-v16.5.0
+gohugo
 iosevka-nerd-font
 iosevka-v34.9.0
 jetbrains-v2.304
+krita
 lazygit_v0.64.0
 love-v11.5
 macOS-cursors-v2.0.1
 matlab-symlinks
 nvim_v0.12.5
-odin-v2026-08
+odin-v2026-12
 ols-v2026-06
 opencode
 opentabletdriver-v0.6.7
@@ -34,5 +36,6 @@ texlab-v5.26.0
 tinymist-v0.15.8
 tree-sitter-cli-v0.27.0
 typst-v0.15.1
+zed-git
 zen
 zoxide-v0.10.0

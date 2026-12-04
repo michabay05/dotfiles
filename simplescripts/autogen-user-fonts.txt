@@ -1,4 +1,8 @@
 # AUTO-GENERATED FILE (mabay)
+cambriab.ttf
+cambriai.ttf
+cambria.ttc
+cambriaz.ttf
 CascadiaCode
 CascadiaCode
 CascadiaCode-Italic
@@ -11,6 +15,10 @@ CodeNewRomanNerdFontPropo-Bold.otf
 CodeNewRomanNerdFontPropo-Italic.otf
 CodeNewRomanNerdFontPropo-Regular.otf
 CodeNewRomanNerdFont-Regular.otf
+consolab.ttf
+consolai.ttf
+consola.ttf
+consolaz.ttf
 DejaVuSansMNerdFont
 DejaVuSansMNerdFontMono
 DejaVuSansMNerdFontPropo
