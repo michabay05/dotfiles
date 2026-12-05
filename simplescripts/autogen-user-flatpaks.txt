@@ -1,4 +1,5 @@
 # AUTO-GENERATED FILE (mabay)
+FreeRDP Client	com.freerdp.FreeRDP	3.34.1	stable	flathub	user
 Rnote	com.github.flxzt.rnote	0.14.2	stable	flathub	system
 Foliate	com.github.johnfactotum.Foliate	3.3.0	stable	flathub	system
 Flatseal	com.github.tchx84.Flatseal	2.4.1	stable	flathub	system
@@ -7,6 +8,7 @@ OBS Studio	com.obsproject.Studio	33.0.3	stable	flathub	system
 Slack	com.slack.Slack	4.53.280	stable	flathub	system
 Super Productivity	com.super_productivity.SuperProductivity	v20.1.0	stable	flathub	system
 Obsidian	md.obsidian.Obsidian	1.15.1	stable	flathub	system
+Kamoso	org.kde.kamoso	26.08.3	stable	flathub	system
 KeePassXC	org.keepassxc.KeePassXC	2.8.0	stable	flathub	system
 Ladybird	org.ladybird.Ladybird	2026.48.0	stable	ladybird	user
 ONLYOFFICE Desktop Editors	org.onlyoffice.desktopeditors	10.0.0	stable	flathub	system

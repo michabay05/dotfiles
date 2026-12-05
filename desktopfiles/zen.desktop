@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Zen Browser
+Icon=/home/mabayneh/opt/zen/browser/chrome/icons/default/default128.png
+Exec=/home/mabayneh/opt/zen/zen --new-window
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;application/x-xpinstall;application/pdf;application/json;
+Categories=Network;WebBrowser;
+Keywords=Internet;WWW;Browser;Web;Explorer;
+StartupWMClass=zen-alpha
