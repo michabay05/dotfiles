@@ -24,7 +24,10 @@ lazygit_v0.64.0
 love-v11.5
 macOS-cursors-v2.0.1
 matlab-symlinks
+milton-git
+neovim-git
 nvim_v0.12.5
+nvim_v0.13
 odin-v2026-12
 ols-v2026-06
 opencode

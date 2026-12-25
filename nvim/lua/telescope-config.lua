@@ -46,17 +46,26 @@ local function get_search_dirs()
     return dirs
 end
 
+-- NOTE(mabay): Removing this for now.
+-- remap("n", "<leader>f", function()
+--     -- Expands full path of the current buffer and gets its head directory
+--     local buffer_dir = vim.fn.expand("%:p:h")
+--
+--     -- Fallback to global cwd if the buffer has no file on disk
+--     if buffer_dir == "" then
+--         buffer_dir = vim.fn.getcwd()
+--     end
+--
+--     builtin.find_files({
+--         prompt_title = "Find files in buffer dir",
+--         cwd = buffer_dir,
+--         hidden = true, noignore = true,
+--     })
+-- end, { desc = "Find files in current working directory" })
+
 remap("n", "<leader>f", function()
-    -- Expands full path of the current buffer and gets its head directory
-    local buffer_dir = vim.fn.expand("%:p:h")
-
-    -- Fallback to global cwd if the buffer has no file on disk
-    if buffer_dir == "" then
-        buffer_dir = vim.fn.getcwd()
-    end
-
     builtin.find_files({
-        prompt_title = "Find files in buffer dir",
+        prompt_title = "Find files",
         cwd = buffer_dir,
         hidden = true, noignore = true,
     })

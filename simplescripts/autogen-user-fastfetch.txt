@@ -3,9 +3,9 @@
         .:oyyyyyyyyyyyyyyyyyyo:`            -----------------
       -oyyyyyyyodMMyyyyyyyysyyyyo-          OS: Kubuntu 26.04.1 LTS (Resolute Raccoon) x86_64
     -syyyyyyyyyydMMyoyyyydmMMyyyyys-        Host: 83KS (IdeaPad 5 2-in-1 16IAL10)
-   oyyysdMysyyyydMMMMMMMMMMMMMyyyyyyyo      Kernel: Linux 7.0.0-44-generic
- `oyyyydMMMMysyysoooooodMMMMyyyyyyyyyo`     Uptime: 2 hours, 8 mins
- oyyyyyydMMMMyyyyyyyyyyyysdMMysssssyyyo     Packages: 3426 (dpkg), 30 (flatpak-system), 8 (flatpak-user), 13 (snap)
+   oyyysdMysyyyydMMMMMMMMMMMMMyyyyyyyo      Kernel: Linux 7.0.0-48-generic
+ `oyyyydMMMMysyysoooooodMMMMyyyyyyyyyo`     Uptime: 3 hours, 21 mins
+ oyyyyyydMMMMyyyyyyyyyyyysdMMysssssyyyo     Packages: 3539 (dpkg), 32 (flatpak-system), 15 (flatpak-user), 13 (snap)
 -yyyyyyyydMysyyyyyyyyyyyyyysdMMMMMysyyy-    Shell: bash 5.3.9
 oyyyysoodMyyyyyyyyyyyyyyyyyyydMMMMysyyyo    Display (MSI G273): 1920x1080 in 27", 120 Hz [External]
 yyysdMMMMMyyyyyyyyyyyyyyyyyyysosyyyyyyyy    DE: KDE Plasma 6.6.7
@@ -18,11 +18,11 @@ oyyyyysosdyyyyyyyyyyyyyyyyyyydMMMMysyyyo    WM Theme: Breeze
     -syyyyyyyyydMMMysyyydMMMysyyyys-        Terminal: pre-commit
       -oyyyyyyydMMyyyyyyysosyyyyo-          CPU: Intel(R) Core(TM) Ultra 7 255U (4+8+2) @ 5.20 GHz
         ./oyyyyyyyyyyyyyyyyyyo/.            GPU: Intel Graphics @ 2.10 GHz [Integrated]
-           `.:/oosyyyysso/:.`               Memory: 16.64 GiB / 30.84 GiB (54%)
+           `.:/oosyyyysso/:.`               Memory: 15.55 GiB / 30.84 GiB (50%)
                                             Swap: 0 B / 512.00 MiB (0%)
-                                            Disk (/): 268.49 GiB / 937.53 GiB (29%) - ext4
+                                            Disk (/): 292.59 GiB / 937.53 GiB (31%) - ext4
                                             Local IP (wlp3s0): 192.168.4.50/22
-                                            Battery (L23C3PE1): 85% [AC Connected]
+                                            Battery (L23C3PE1): 65% [AC Connected, Charging]
                                             Locale: en_US.UTF-8
                                             
                                             [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m

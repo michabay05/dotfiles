@@ -7,6 +7,45 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "cli_default_open_behavior": "existing_window",
+  "tabs": {
+    "git_status": false
+  },
+  "title_bar": {
+    "show_branch_status_icon": false
+  },
+  "scrollbar": {
+    "git_diff": true
+  },
+  "gutter": {
+    "git_gutter_width": {
+      "custom": 4.0
+    }
+  },
+  "git": {
+    "git_gutter": "tracked_files",
+    "blame": {
+      "show_avatar": true
+    },
+    "file_diff": {
+      "show_full_file": true
+    },
+    "commit_view": {
+      "expand_files": true
+    },
+    "show_stage_restore_buttons": true,
+    "enable_diff": true,
+    "enable_status": true,
+    "date_format": "locale",
+    "inline_blame": {
+      "show_commit_summary": true,
+      "location": "status_bar",
+      "enabled": true
+    }
+  },
+  "colorize_brackets": false,
+  "lsp_highlight_debounce": 75,
+  "base_keymap": "VSCode",
   "agent_buffer_font_size": 15.5,
   "agent_ui_font_size": 15.5,
   "buffer_line_height": {
@@ -31,9 +70,13 @@
     "dock": "left",
   },
   "git_panel": {
+    "tree_view": true,
+    "diff_stats": true,
+    "button": true,
     "dock": "left",
   },
   "project_panel": {
+    "bold_folder_labels": true,
     "dock": "left",
   },
   "telemetry": {
