@@ -4,7 +4,7 @@
       -oyyyyyyyodMMyyyyyyyysyyyyo-          OS: Kubuntu 26.04.1 LTS (Resolute Raccoon) x86_64
     -syyyyyyyyyydMMyoyyyydmMMyyyyys-        Host: 83KS (IdeaPad 5 2-in-1 16IAL10)
    oyyysdMysyyyydMMMMMMMMMMMMMyyyyyyyo      Kernel: Linux 7.0.0-48-generic
- `oyyyydMMMMysyysoooooodMMMMyyyyyyyyyo`     Uptime: 3 hours, 21 mins
+ `oyyyydMMMMysyysoooooodMMMMyyyyyyyyyo`     Uptime: 3 hours, 23 mins
  oyyyyyydMMMMyyyyyyyyyyyysdMMysssssyyyo     Packages: 3539 (dpkg), 32 (flatpak-system), 15 (flatpak-user), 13 (snap)
 -yyyyyyyydMysyyyyyyyyyyyyyysdMMMMMysyyy-    Shell: bash 5.3.9
 oyyyysoodMyyyyyyyyyyyyyyyyyyydMMMMysyyyo    Display (MSI G273): 1920x1080 in 27", 120 Hz [External]
@@ -18,11 +18,11 @@ oyyyyysosdyyyyyyyyyyyyyyyyyyydMMMMysyyyo    WM Theme: Breeze
     -syyyyyyyyydMMMysyyydMMMysyyyys-        Terminal: pre-commit
       -oyyyyyyydMMyyyyyyysosyyyyo-          CPU: Intel(R) Core(TM) Ultra 7 255U (4+8+2) @ 5.20 GHz
         ./oyyyyyyyyyyyyyyyyyyo/.            GPU: Intel Graphics @ 2.10 GHz [Integrated]
-           `.:/oosyyyysso/:.`               Memory: 15.55 GiB / 30.84 GiB (50%)
+           `.:/oosyyyysso/:.`               Memory: 15.52 GiB / 30.84 GiB (50%)
                                             Swap: 0 B / 512.00 MiB (0%)
-                                            Disk (/): 292.59 GiB / 937.53 GiB (31%) - ext4
+                                            Disk (/): 292.58 GiB / 937.53 GiB (31%) - ext4
                                             Local IP (wlp3s0): 192.168.4.50/22
-                                            Battery (L23C3PE1): 65% [AC Connected, Charging]
+                                            Battery (L23C3PE1): 67% [AC Connected, Charging]
                                             Locale: en_US.UTF-8
                                             
                                             [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
